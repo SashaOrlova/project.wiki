@@ -20,9 +20,9 @@ After you can inclide file HashSet in your code. File "test.cpp" provided unit t
 `bool erase (const K& key, Func f)`  
   Deletes the item from the set  
   The Func interface is  
-  struct functor {  
-    void operator()( value_type& item );  
-  };  
+ ` struct functor {  `
+    `void operator()( value_type& item );  `
+  `};  `
 
 `template<typename Func >`  
 `bool find (const K& key, Func f)`  
@@ -31,7 +31,6 @@ After you can inclide file HashSet in your code. File "test.cpp" provided unit t
 `  struct functor {`  
     `void operator()( K& item, K& key );`  
   `};`  
- 
  
 `bool contains (const K& key)`  
   Checks whether the set contains element  
