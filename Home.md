@@ -2,6 +2,11 @@
 Install libcds using this instruction https://github.com/khizmax/libcds/blob/master/build/cmake/readme.md
 After you can inclide file HashSet in your code. File "test.cpp" provided unit tests for testing HashSet.
 
+
+### ------Class Description-------  
+HashSet<GC, K, Traits>  
+Where GC - type of garbage collector you want to use. K - type of keys. Traits must contains traits for feldmanhashmap, list_type - one of cds::contains::LazyList, cds::contains::MichaelList, cds::contains::IterableList, cxx_list_allocator - allocator used for create new list.  
+
 ### ------ Public Member Functions-------  
 
 `HashSet()`  
