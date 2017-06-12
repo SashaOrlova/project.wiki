@@ -1,6 +1,8 @@
-# ------Build instructions-------
+###  ------Build instructions-------  
 Install libcds using this instruction https://github.com/khizmax/libcds/blob/master/build/cmake/readme.md
 After you can inclide file HashSet in your code. File "test.cpp" provided unit tests for testing HashSet.
+
+### ------ Public Member Functions-------  
 
 `HashSet()`  
   Creates empty set
