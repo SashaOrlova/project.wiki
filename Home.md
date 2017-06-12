@@ -11,7 +11,7 @@ After you can inclide file HashSet in your code. File "test.cpp" provided unit t
   Destructs the set and frees all data
 
 `bool insert (const K& key)`  
-  Inserts new element (also with same hash). Exept situation when this element in HashSet
+  Inserts new element (also with same hash). Except situation when this element in HashSet
 
 `bool erase (const K& key)`  
   Deletes the item from the set
@@ -50,5 +50,5 @@ After you can inclide file HashSet in your code. File "test.cpp" provided unit t
 `size_t array_node_size () const`  
   Returns the size of the array node.  
  
-`void get_level_statistics (std::vector< feldman_hashset::level_statistics > &stat) const`  
+`void get_level_statistics (std::vector< feldman_hashmap::level_statistics > &stat) const`  
   Collects tree level statistics into stat  
