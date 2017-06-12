@@ -5,7 +5,7 @@ After you can inclide file HashSet in your code. File "test.cpp" provided unit t
 
 ### ------Class Description-------  
 HashSet<GC, K, Traits>  
-Where GC - type of garbage collector you want to use. K - type of keys. Traits must contains traits for feldmanhashmap, list_type - one of cds::contains::LazyList, cds::contains::MichaelList, cds::contains::IterableList, cxx_list_allocator - allocator used for create new list.  
+Where GC - type of garbage collector you want to use. K - type of keys. Traits must contains traits for feldmanhashmap, list_type - one of cds::container::LazyList, cds::container::MichaelList, cds::container::IterableList, cxx_list_allocator - allocator used for create new list.  
 
 ### ------ Public Member Functions-------  
 
