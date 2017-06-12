@@ -4,8 +4,8 @@ After you can inclide file HashSet in your code. File "test.cpp" provided unit t
 
 
 ### ------Class Description-------  
-HashSet<GC, K, Traits> - container where you can keep objects with same hash(with collisions, which can appear case of bad hash function). Inside it contains feldmanhashmap and collisions kept in list, which type you can choose by yourself. When your try to insert new key in HashSet created new list and inserting this list in FeldmanHashMap, for using all hash. But value with this key may exist, and if it happen new key inserted in list of collisions.   
-Description of template arguments : GC - type of garbage collector you want to use. K - type of keys. Traits must contains traits for feldmanhashmap, list_type - one of cds::container::LazyList, cds::container::MichaelList, cds::container::IterableList, cxx_list_allocator - allocator used for create new list.  
+HashSet<GC, K, Traits> - container where you can keep objects with same hash(with collisions, which can appear in case of bad hash function). Inside it contains feldmanhashmap and collisions kept in list, which type you can choose by yourself. When your try to insert new key in HashSet created new list and inserting this list in FeldmanHashMap, for using all hash. But value with this key may exist, and if it happen new key inserted in list of collisions.   
+Description of template arguments : GC - type of garbage collector to use. K - type of keys. Traits must contains traits for feldmanhashmap, list_type - one of cds::container::LazyList, cds::container::MichaelList, cds::container::IterableList, cxx_list_allocator - allocator used for create new list.  
 
 ### ------ Public Member Functions-------  
 
