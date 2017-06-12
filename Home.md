@@ -1,0 +1,53 @@
+# ------Build instructions-------
+Install libcds using this instruction https://github.com/khizmax/libcds/blob/master/build/cmake/readme.md
+After you can inclide file HashSet in your code. File "test.cpp" provided unit tests for testing HashSet.
+
+`HashSet()`
+  Creates empty set
+ 
+`~HashSet ()`
+  Destructs the set and frees all data
+
+`bool insert (const K& key)`
+  Inserts new element (also with same hash). Exept situation when this element in HashSet
+
+`bool erase (const K& key)`
+  Deletes the item from the set
+
+`template<typename Func >`
+`bool erase (const K& key, Func f)`
+  Deletes the item from the set
+  The Func interface is
+  struct functor {
+    void operator()( value_type& item );
+  };
+
+`template<typename Func >`
+`bool find (const K& key, Func f)`
+  Finds an item in set
+  The Func interface is
+`  struct functor {`
+    `void operator()( K& item, K& key );`
+  `};`
+ 
+ 
+`bool contains (const K& key)`
+  Checks whether the set contains element
+
+`guarded_ptr get(const K& key)`
+  Finds an item and returns it 
+
+`bool empty () const`
+  Checks if the set is empty
+ 
+`size_t size () const`
+  Returns item count in the set.
+
+`size_t head_size () const`
+  Returns the size of head node.
+ 
+`size_t array_node_size () const`
+  Returns the size of the array node.
+ 
+`void get_level_statistics (std::vector< feldman_hashset::level_statistics > &stat) const`
+  Collects tree level statistics into stat
